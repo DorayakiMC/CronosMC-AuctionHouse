@@ -1,0 +1,23 @@
+auction:
+  duration-hours: 48
+  minimum-price: 1.0
+  maximum-listings-per-player: 10
+
+gui:
+  title: "&8Casa d'Aste"
+
+messages:
+  no-permission: "&cNon hai il permesso."
+  players-only: "&cQuesto comando può essere usato solo da un giocatore."
+  invalid-price: "&cInserisci un prezzo valido."
+  no-item: "&cDevi tenere un oggetto in mano."
+  not-enough-space: "&cNon hai abbastanza spazio nell'inventario."
+  cannot-buy-own: "&cNon puoi acquistare la tua asta."
+  cannot-afford: "&cNon hai abbastanza soldi."
+  listing-created: "&aOggetto messo all'asta per &e{price}&a."
+  listing-limit: "&cHai raggiunto il limite di aste attive."
+  purchased: "&aAcquisto completato per &e{price}&a."
+  sold: "&aLa tua asta è stata venduta per &e{price}&a."
+  cancelled: "&eAsta annullata."
+  reload: "&aConfigurazione ricaricata."
+  economy-missing: "&cVault con un plugin economy non è disponibile."
