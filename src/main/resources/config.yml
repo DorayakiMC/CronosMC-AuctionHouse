@@ -4,7 +4,7 @@ auction:
   maximum-listings-per-player: 10
 
 gui:
-  title: "&8Casa d'Aste"
+  title: "<gradient:#55D6FF:#A78BFA>Casa d'Aste</gradient>"
 
 messages:
   no-permission: "&cNon hai il permesso."
