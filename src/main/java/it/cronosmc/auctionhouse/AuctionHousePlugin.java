@@ -113,7 +113,7 @@ public final class AuctionHousePlugin extends JavaPlugin implements Listener, Ta
         }
     }
 
-    private boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+    public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
         if (!(sender instanceof Player player)) {
             sender.sendMessage(message("players-only"));
             return true;
