@@ -504,7 +504,7 @@ public final class AuctionHousePlugin extends JavaPlugin implements Listener, Ta
     }
 
     private String color(String value) {
-        return ChatColor.translateAlternateColorCodes('&', value);
+        return TextFormatter.format(value);
     }
 
     @Override
