@@ -1,0 +1,28 @@
+name: CronosMC-AuctionHouse
+main: it.cronosmc.auctionhouse.AuctionHousePlugin
+version: 1.0.0
+api-version: "1.21"
+author: DorayakiMC
+description: Casa d'aste configurabile per server Paper/Spigot
+softdepend: [Vault]
+
+commands:
+  auctionhouse:
+    aliases: [ah, aste]
+    description: Gestisce la casa d'aste
+    usage: /<command> [sell|cancel|reload]
+  ah:
+    aliases: [auctionhouse, aste]
+    description: Gestisce la casa d'aste
+    usage: /<command> [sell|cancel|reload]
+
+permissions:
+  auctionhouse.use:
+    description: Permette di usare la casa d'aste
+    default: true
+  auctionhouse.sell:
+    description: Permette di creare aste
+    default: true
+  auctionhouse.admin:
+    description: Permette di ricaricare e gestire il plugin
+    default: op
