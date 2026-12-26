@@ -118,7 +118,7 @@ public final class TextFormatter {
         StringBuffer tagged = new StringBuffer();
         while (tagMatcher.find()) {
             tagMatcher.appendReplacement(tagged,
-                    Matcher.quoteReplacement(ChatColor.of("#" + tagMatcher.group(1)).toString()));
+                    Matcher.quoteReplacement(hexLegacy(tagMatcher.group(1))));
         }
         tagMatcher.appendTail(tagged);
 
@@ -126,9 +126,17 @@ public final class TextFormatter {
         StringBuffer result = new StringBuffer();
         while (matcher.find()) {
             String hex = matcher.group(1) != null ? matcher.group(1) : matcher.group(2);
-            matcher.appendReplacement(result, Matcher.quoteReplacement(ChatColor.of("#" + hex).toString()));
+            matcher.appendReplacement(result, Matcher.quoteReplacement(hexLegacy(hex)));
         }
         matcher.appendTail(result);
+        return result.toString();
+    }
+
+    private static String hexLegacy(String hex) {
+        StringBuilder result = new StringBuilder("§x");
+        for (char character : hex.toLowerCase().toCharArray()) {
+            result.append('§').append(character);
+        }
         return result.toString();
     }
 }
